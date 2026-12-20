@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shopping Mall — Your's Online Mall</title>
+<meta name="description" content="Everything you need, all in one mall — synced live from our store." />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top utility bar -->
+  <div class="topbar">
+    <div class="wrap">
+      <span id="syncStatus" data-state="offline">Sample catalog · connect a store for live sync</span>
+      <button id="refreshSync">Refresh now</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap">
+      <a href="#"><img src="assets/logo-option-1-arch.svg" alt="Shopping Mall" class="logo-mark" /></a>
+
+      <div class="header-search">
+        <span>🔍</span>
+        <input id="searchInput" type="search" placeholder="Search the catalog…" aria-label="Search products" />
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="cartToggle" aria-label="Open cart">
+          🛍️
+          <span id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="hero-eyebrow">Your's Online Mall · live catalog</span>
+        <h1>Everything you need, <em>under one roof</em>.</h1>
+        <p class="lede">Thousands of products across every category — synced live with real stock and pricing, so what you see is always what's actually in store.</p>
+        <a href="#shop" class="btn btn--primary">Shop the mall →</a>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=900&q=80" alt="" />
+        <div class="hero-stat">
+          <strong>12+</strong>
+          <span>Brands &amp; sellers onboard</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <!-- Best Sellers -->
+    <section id="bestSellerSection">
+      <div class="section-head">
+        <div>
+          <h2>Best sellers</h2>
+          <p>Ranked from real sales — pulled straight from our store's order history, never invented.</p>
+        </div>
+      </div>
+      <div class="rail" id="bestSellerRail"></div>
+    </section>
+
+    <!-- Shop -->
+    <section id="shop">
+      <div class="section-head">
+        <div>
+          <h2>Shop everything</h2>
+          <p>Filter, sort, and search the full live catalog.</p>
+        </div>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-filters">
+          <select id="categoryFilter" class="pill" aria-label="Filter by category"></select>
+          <select id="sortSelect" class="pill" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <!-- Trust strip -->
+    <div class="trust-strip">
+      <div><strong>Live inventory</strong><span>Synced from the source, not hand-typed</span></div>
+      <div><strong>Real best sellers</strong><span>Ranked by actual orders, never fabricated</span></div>
+      <div><strong>Secure checkout</strong><span>Handed off to our store's real checkout</span></div>
+      <div><strong>One mall, everything</strong><span>Every category, fair pricing</span></div>
+    </div>
+  </div>
+
+  <!-- Cart -->
+  <div id="cartOverlay"></div>
+  <aside id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h3>Your bag</h3>
+      <button id="cartClose" class="icon-btn" aria-label="Close cart">✕</button>
+    </div>
+    <ul id="cartItems"></ul>
+    <p id="cartEmpty">Your bag is empty — start adding pieces you love.</p>
+    <div class="cart-foot">
+      <div class="cart-total-row"><span>Subtotal</span><span id="cartTotal">PKR 0</span></div>
+      <button id="checkoutBtn" class="btn btn--primary">Checkout</button>
+      <p class="cart-note">Taxes &amp; shipping calculated at checkout.</p>
+    </div>
+  </aside>
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <img src="assets/logo-option-1-arch.svg" alt="Shopping Mall" style="height:38px; margin-bottom:14px;" />
+        <p>Your's Online Mall — everything you need, in one place, built on a live, always-current catalog.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul><li><a href="#shop">All products</a></li><li><a href="#bestSellerSection">Best sellers</a></li><li><a href="promo-toolkit.html">Promo toolkit</a></li></ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul><li><a href="#">Shipping &amp; returns</a></li><li><a href="#">Track an order</a></li><li><a href="#">Contact us</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Shopping Mall. All rights reserved.</span>
+      <span id="syncStatus2"></span>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/live-sync.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
