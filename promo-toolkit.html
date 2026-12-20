@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shopping Mall — Promo Toolkit</title>
+<link rel="stylesheet" href="css/style.css" />
+<style>
+  .toolkit { max-width: 720px; margin: 0 auto; padding: 60px 0 100px; }
+  .toolkit label { display: block; font-size: 13px; font-weight: 600; margin: 22px 0 8px; letter-spacing: 0.4px; }
+  .toolkit select, .toolkit textarea {
+    width: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px;
+    font-family: 'Archivo', sans-serif; font-size: 14px; background: #fff;
+  }
+  .toolkit textarea { min-height: 140px; resize: vertical; }
+  .preview-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-top: 26px; }
+  .preview-card img { width: 100%; border-radius: 10px; margin-bottom: 14px; aspect-ratio: 4/5; object-fit: cover; }
+  .tone-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+  .tone-row button {
+    padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); font-size: 13px;
+  }
+  .tone-row button.active { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+  #copyBtn { margin-top: 16px; }
+</style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a href="index.html"><img src="assets/logo-option-1-arch.svg" alt="Shopping Mall" class="logo-mark" /></a>
+      <div class="header-actions"><a href="index.html" class="btn btn--ghost">← Back to store</a></div>
+    </div>
+  </header>
+
+  <div class="wrap toolkit">
+    <h1>Promo toolkit</h1>
+    <p style="color:#6b6258; margin-top:10px;">Pick any product from the live catalog and generate a ready-to-post caption.</p>
+
+    <label for="productSelect">Product</label>
+    <select id="productSelect"></select>
+
+    <label>Tone</label>
+    <div class="tone-row" id="toneRow">
+      <button data-tone="warm" class="active">Warm &amp; inviting</button>
+      <button data-tone="bold">Bold &amp; punchy</button>
+      <button data-tone="minimal">Minimal &amp; clean</button>
+    </div>
+
+    <label for="caption">Generated caption</label>
+    <textarea id="caption" readonly></textarea>
+    <button id="copyBtn" class="btn btn--primary">Copy caption</button>
+
+    <div class="preview-card" id="previewCard"></div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/live-sync.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/promo.js"></script>
+</body>
+</html>

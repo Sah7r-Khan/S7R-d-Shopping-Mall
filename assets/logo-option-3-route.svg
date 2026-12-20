@@ -1,0 +1,29 @@
+<svg viewBox="0 0 460 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shopping Mall logo, line route mark">
+  <defs>
+    <style>
+      .word {
+        font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+        font-weight: 600;
+        letter-spacing: 3px;
+        fill: #221C16;
+      }
+      .tagline {
+        font-family: 'Archivo', Helvetica, Arial, sans-serif;
+        letter-spacing: 3px;
+        font-weight: 600;
+        fill: #1B4B43;
+      }
+    </style>
+  </defs>
+
+  <!-- Route line with waypoints -->
+  <path d="M30 60 C 90 10, 150 110, 210 60 S 330 10, 390 60"
+        fill="none" stroke="#C1502E" stroke-width="5" stroke-linecap="round" transform="translate(20,0)"/>
+  <circle cx="50" cy="60" r="7" fill="#C9952C"/>
+  <circle cx="230" cy="60" r="7" fill="#1B4B43"/>
+  <circle cx="410" cy="60" r="7" fill="#C9952C"/>
+
+  <!-- Wordmark, centered -->
+  <text x="230" y="135" text-anchor="middle" class="word" font-size="34">SHOPPING MALL</text>
+  <text x="230" y="162" text-anchor="middle" class="tagline" font-size="13">YOUR'S ONLINE MALL</text>
+</svg>

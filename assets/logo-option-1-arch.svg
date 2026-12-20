@@ -1,0 +1,32 @@
+<svg viewBox="0 0 600 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shopping Mall logo, arch mark">
+  <defs>
+    <style>
+      .ink { fill: #221C16; }
+      .gold { fill: #C9952C; }
+      .word {
+        font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+        font-weight: 600;
+        letter-spacing: 1px;
+      }
+      .tagline {
+        font-family: 'Archivo', Helvetica, Arial, sans-serif;
+        letter-spacing: 3px;
+        font-weight: 600;
+      }
+    </style>
+  </defs>
+
+  <!-- Arch mark -->
+  <g transform="translate(10,15)">
+    <path d="M10 110 V55 C10 22 35 2 60 2 C85 2 110 22 110 55 V110"
+          fill="none" stroke="#C1502E" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="38" cy="78" r="5" class="gold"/>
+    <circle cx="60" cy="86" r="5" class="gold"/>
+    <circle cx="82" cy="78" r="5" class="gold"/>
+    <path d="M30 110 H90" stroke="#221C16" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="140" y="76" class="word ink" font-size="36">SHOPPING MALL</text>
+  <text x="142" y="102" class="tagline gold" font-size="13">YOUR'S ONLINE MALL</text>
+</svg>
