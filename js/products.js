@@ -168,3 +168,5 @@ window.MALL_PRODUCTS = [
     tags: ["men", "new"],
   },
 ];
+// Sample entries carry no ratings or review counts; real ones are never invented.
+window.MALL_PRODUCTS.forEach(function (p) { p.rating = null; p.reviews = 0; });
